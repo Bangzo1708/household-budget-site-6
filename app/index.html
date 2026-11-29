@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HomeLedger — Household Budget, Planned Together</title>
+<meta name="description" content="HomeLedger keeps one household's money in one place: income, spending, monthly budgets per category, savings goals and plain-English reports. Works offline, saves on your device.">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="#/"><span class="mark">$</span><span>HomeLedger<small>household budget</small></span></a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#/" data-page="dashboard">Dashboard</a>
+      <a href="#/transactions" data-page="transactions">Transactions</a>
+      <a href="#/budgets" data-page="budgets">Budgets</a>
+      <a href="#/goals" data-page="goals">Goals</a>
+      <a href="#/reports" data-page="reports">Reports</a>
+    </nav>
+    <div class="month-switch" aria-label="Month">
+      <button id="month-prev" type="button" aria-label="Previous month">‹</button>
+      <strong id="month-label">November 2026</strong>
+      <button id="month-next" type="button" aria-label="Next month">›</button>
+    </div>
+    <button class="linkbtn" id="reset-demo" type="button">Reset demo data</button>
+  </div>
+</header>
+
+<main class="wrap" id="view" aria-live="polite"></main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p><strong>HomeLedger</strong> — a household budget kept by the Alvarez family: Mara, Tom, Leo &amp; Ana.
+    Every figure on this site is real demo bookkeeping for September–November 2026; add, edit or
+    delete anything and it saves on your device, nothing leaves it.</p>
+    <p>Plan first, spend second, save what is left. · Works offline · No account, no ads, no fees.</p>
+  </div>
+</footer>
+
+<script type="module" src="./app.js"></script>
+</body>
+</html>
